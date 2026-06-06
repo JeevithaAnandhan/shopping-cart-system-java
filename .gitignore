@@ -1,0 +1,16 @@
+build/
+target/
+bin/
+
+*.class
+
+.settings/
+.project
+.classpath
+
+.metadata/
+
+.idea/
+.vscode/
+
+*.log
